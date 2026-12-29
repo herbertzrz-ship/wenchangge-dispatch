@@ -1,14 +1,15 @@
 # 文昌阁多Agent派活系统（免费版）/ Wenchang Pavilion Multi-Agent Dispatch (Free)
 
-把你的主 Agent 变成总调度，带一支固定分工的 AI 员工队伍干活：
-调研、代码、文案、设计、进度、验收、跑腿、长文档，各有主人，
-带状态栏、任务看板和验收流程。源自一个真实运行的 3D AI 办公室
-「扬州文昌阁」的日常调度经验。
+把你的主 Agent 变成总调度，带一支固定分工的 AI 员工队伍干活。
+你只输入一句话任务，总调度自动判断派给谁并真正派发，
+看板只读自动更新进度——不用复制派活词、不用选人、不用填看板。
+源自一个真实运行的 3D AI 办公室「扬州文昌阁」的日常调度经验。
 
-Turn your main agent into a dispatcher running a fixed-role AI staff:
-research, code, writing, design, progress tracking, QA, errands, and
-long-document work — with status bars, a task board, and acceptance
-checks. Distilled from a real, daily-running 3D AI office.
+Turn your main agent into a dispatcher running a fixed-role AI staff.
+You type one sentence; the dispatcher decides who does it, actually
+dispatches, and the read-only board updates itself — no copying
+dispatch prompts, no picking staff, no filling in the board.
+Distilled from a real, daily-running 3D AI office.
 
 ## 安装 / Install
 
@@ -52,9 +53,9 @@ assign, track, verify, and report. See `examples/` for a full run.
 
 | | 免费版 Free | 完整版 Pro（筹备中） |
 |---|---|---|
-| 员工编制 | 通用 8+1 编制 | 多行业预设（电商/自媒体/开发/本地商家） |
+| 员工编制 | 通用编制 | 多行业预设（电商/自媒体/开发/本地商家） |
 | 模板 | 派活/看板/名册基础版 | 话术库、验收清单、检查点系统 |
-| 自动化 | 手工维护看板 | 看板脚本、状态自动同步 |
+| 自动化 | 派活自动化流程 + 只读自动更新看板 | 看板脚本、状态自动同步 |
 | 集成 | 通用 SKILL.md | 主流框架开箱配置 |
 | 更新 | — | 持续更新 |
 
@@ -62,6 +63,13 @@ assign, track, verify, and report. See `examples/` for a full run.
 
 MIT。免费使用、修改、分发，请保留出处。
 MIT licensed. Free to use, modify, and redistribute with attribution.
+
+## 更新日志 / Changelog
+
+- **2026-12-29（v0.2.0-free）**：派活全自动化——用户一句话输入、
+  总调度自动判断派给谁并真正派发、看板只读自动更新进度、
+  状态点随忙碌变色；验收清单加入动画实体路径避障等实测教训。
+- 2026-12-29（v0.1.0-free）：首发，8+1 编制与五步派活流程。
 
 ---
 
